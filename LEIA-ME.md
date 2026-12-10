@@ -6,6 +6,10 @@ Devolve a interface web completa (Fluidd) **e a câmera ao vivo** na aba **Dispo
 
 Não precisa de root e não altera o firmware: nada é instalado na impressora. Um servidorzinho roda no seu PC.
 
+> [!IMPORTANT]
+> **Testado em uma única impressora:** uma Creality **K1C 2025** com firmware **`V1.0.0.24.20250826S`**, usando OrcaSlicer 2.5.2 no Windows 11.
+> Encare como **um ponto de partida para a comunidade**, não como um produto pronto. Se você tem outro firmware ou outro modelo da Creality, teste e [conte o resultado](../../issues/new?template=compatibility-report.md), funcionando ou não. Assim todo mundo ajuda a melhorar. Veja [Como contribuir](#como-contribuir).
+
 ![Fluidd conectado a uma K1C 2025: progresso da impressão, câmera ao vivo, temperaturas](docs/painel-fluidd.jpg)
 
 ## Por que a aba Dispositivo dá 404
@@ -80,10 +84,28 @@ node server.js                       # depois abra http://127.0.0.1:4408
 
 ## Testado com
 
-- Creality **K1C 2025**, firmware `V1.0.0.24.20250826S` (API `nexusp v0.1.1`)
-- OrcaSlicer 2.5.2 no Windows 11, Node.js 24, Fluidd v1.38.2
+| | Versão |
+|---|---|
+| Impressora | Creality **K1C 2025** (a revisão sem root e sem interface web) |
+| Firmware da impressora | **`V1.0.0.24.20250826S`** (API `nexusp v0.1.1`) |
+| Fatiador | OrcaSlicer 2.5.2 |
+| PC | Windows 11, Node.js 24 |
+| Fluidd | v1.38.2 (release oficial) |
 
-Outras versões `V1.0.0.x` da K1C 2025 devem funcionar. Outras impressoras Creality com a mesma API "nexusp" e a câmera `webrtc_local` podem funcionar também, mas não foram testadas. Abra uma issue contando seu modelo e firmware, dando certo ou não.
+Esse é o **único** conjunto testado até agora. Outras versões `V1.0.0.x` da K1C 2025 *provavelmente* funcionam. Outras impressoras Creality com a mesma API "nexusp" e a câmera `webrtc_local` (K1 SE 2025, Hi, K2…) *talvez* funcionem, mas não foram testadas. Uma atualização de firmware pode mudar a API a qualquer momento.
+
+## Como contribuir
+
+Este projeto existe para que quem tem uma K1C 2025 continue usando o OrcaSlicer sem depender do Creality Print. Ele funciona no conjunto acima, e a comunidade pode fazer ele funcionar para mais gente:
+
+- **Relatos de compatibilidade.** Abra uma issue com o [modelo de compatibilidade](../../issues/new?template=compatibility-report.md): modelo, firmware, sistema e o que funcionou. Contar que funcionou ajuda tanto quanto contar que deu problema.
+- **Bugs da API da impressora.** O servidor já contorna vários defeitos da API da Creality. Se você achar outro, o `painel/painel.log` mostra qual método a impressora recusou.
+- **Ideias que ajudariam:**
+  - testar e ajustar para outros modelos da Creality;
+  - instalador para macOS e Linux;
+  - detectar sozinho quando o IP da impressora muda;
+  - mais traduções.
+- **Pull requests são bem-vindos.** Mantenha o painel sem alterações na impressora e no próprio Fluidd; tudo deve continuar rodando no PC.
 
 ## Problemas comuns
 

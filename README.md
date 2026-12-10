@@ -6,6 +6,10 @@ Brings back a full web interface (Fluidd) **and the live camera** in OrcaSlicer'
 
 No root, no firmware changes, nothing is installed on the printer. A small local server runs on your PC.
 
+> [!IMPORTANT]
+> **Tested on a single printer:** a Creality **K1C 2025** running firmware **`V1.0.0.24.20250826S`**, with OrcaSlicer 2.5.2 on Windows 11.
+> Treat it as a **starting point for the community**, not a finished product. If you have another firmware or another Creality model, please test it and [report what happened](../../issues/new?template=compatibility-report.md), whether it worked or not, and help improve it. See [Contributing](#contributing).
+
 ![Fluidd running against a K1C 2025: print progress, live camera, temperatures](docs/painel-fluidd.jpg)
 
 ## Why the Device tab shows 404
@@ -80,10 +84,28 @@ node server.js                       # then open http://127.0.0.1:4408
 
 ## Tested with
 
-- Creality **K1C 2025**, firmware `V1.0.0.24.20250826S` (API `nexusp v0.1.1`)
-- OrcaSlicer 2.5.2 on Windows 11, Node.js 24, Fluidd v1.38.2
+| | Version |
+|---|---|
+| Printer | Creality **K1C 2025** (the revision without root and without a web UI) |
+| Printer firmware | **`V1.0.0.24.20250826S`** (API `nexusp v0.1.1`) |
+| Slicer | OrcaSlicer 2.5.2 |
+| PC | Windows 11, Node.js 24 |
+| Fluidd | v1.38.2 (official release) |
 
-Other K1C 2025 firmware in the `V1.0.0.x` line will probably work. Other Creality printers that use the same "nexusp" API and `webrtc_local` camera might work too, but they are untested. Please open an issue with your model and firmware, whether it works or not.
+That is the **only** setup it has been tested on. Other K1C 2025 firmware in the `V1.0.0.x` line will *probably* work. Other Creality printers that use the same "nexusp" API and `webrtc_local` camera (K1 SE 2025, Hi, K2…) *might* work, but they are untested. A firmware update can change the API at any time.
+
+## Contributing
+
+This project exists so that K1C 2025 owners can keep using OrcaSlicer without Creality Print. It works on the setup above, and the community can make it work for more people:
+
+- **Compatibility reports.** Open an issue with the [compatibility template](../../issues/new?template=compatibility-report.md) (model, firmware, OS, what worked). Reports of what works are just as useful as reports of what doesn't.
+- **Bugs in the printer API.** The server already works around several quirks of Creality's API. If you find another one, the `painel/painel.log` file shows which method the printer refused.
+- **Ideas that would help:**
+  - test it and adjust it for other Creality models;
+  - an installer for macOS and Linux;
+  - detect automatically when the printer's IP changes;
+  - more translations.
+- **Pull requests are welcome.** Keep the panel free of changes to the printer and to Fluidd itself; everything should stay on the PC side.
 
 ## Troubleshooting
 
