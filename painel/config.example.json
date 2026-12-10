@@ -1,0 +1,7 @@
+{
+  "printerIp": "192.168.0.50",
+  "moonrakerPort": 7125,
+  "cameraPort": 8000,
+  "listenHost": "127.0.0.1",
+  "listenPort": 4408
+}

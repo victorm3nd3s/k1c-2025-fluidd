@@ -1,0 +1,17 @@
+{
+  "name": "painel-k1c",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local server that serves Fluidd and fills the gaps in the Creality K1C 2025 API (cameras, WebRTC, malformed JSON) for OrcaSlicer's Device tab.",
+  "license": "MIT",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

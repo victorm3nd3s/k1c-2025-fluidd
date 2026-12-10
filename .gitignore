@@ -1,0 +1,12 @@
+# Baixado pelo instalador (release oficial do Fluidd, GPL-3.0)
+/fluidd/
+
+# Dependencias do Node
+node_modules/
+
+# Configuracao e estado locais de cada usuario
+/painel/config.json
+/painel/webcams.json
+/painel/*.tmp
+/painel/*.log
+/painel/*.log.old
