@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This project does not include Fluidd. The installer downloads the official
-Fluidd release (https://github.com/fluidd-core/fluidd), which is licensed
-separately under GPL-3.0 by its authors.
-
-Not affiliated with, endorsed by or sponsored by Creality.
