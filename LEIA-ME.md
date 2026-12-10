@@ -46,7 +46,7 @@ Só aceita conexões do próprio PC (`127.0.0.1`); nada fica exposto na sua rede
 ## Instalação (Windows)
 
 1. Instale o **Node.js LTS** (versão 18 ou mais nova) em <https://nodejs.org>, ou rode `winget install OpenJS.NodeJS.LTS`.
-2. Baixe este repositório (**Code → Download ZIP**) e extraia num lugar fixo, por exemplo `Documentos\painel-k1c`.
+2. Baixe o **`painel-k1c-vX.Y.Z.zip`** do [release mais recente](../../releases/latest) (ou use **Code → Download ZIP**) e extraia num lugar fixo, por exemplo `Documentos\painel-k1c`.
 3. Ligue a impressora e dê dois cliques em **`instalar.cmd`**.
    - Ele acha a impressora na rede (ou pergunta o IP).
    - Baixa o Fluidd e instala a dependência.

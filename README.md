@@ -46,7 +46,7 @@ It listens on `127.0.0.1` only, so nothing is exposed to your network.
 ## Install (Windows)
 
 1. Install **Node.js LTS** (version 18 or newer) from <https://nodejs.org>, or run `winget install OpenJS.NodeJS.LTS`.
-2. Download this repository (**Code → Download ZIP**) and extract it somewhere permanent, for example `Documents\k1c-panel`.
+2. Download **`painel-k1c-vX.Y.Z.zip`** from the [latest release](../../releases/latest) (or use **Code → Download ZIP**) and extract it somewhere permanent, for example `Documents\painel-k1c`.
 3. Turn the printer on and double-click **`instalar.cmd`**.
    - It finds the printer on your network, or asks for its IP.
    - It downloads Fluidd and installs the dependency.
